@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.pyc
+data/*.db
+scan_*.csv
+report_scan_*.html
